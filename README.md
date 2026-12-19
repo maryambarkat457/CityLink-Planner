@@ -1,10 +1,10 @@
-# CityLink - Smart City Network Planner
+# CityLink-Planner - Smart City Network Planner
 
 > Data Structures Lab (CS 216L) - Individual Mini Project
-> **Name:** YOUR NAME  |  **Roll No:** YOUR ROLL NUMBER  |  **Language:** Java (Eclipse IDE)
+> **Name:** Maryam barkat|  **Roll No:** 28 |  **Language:** Java (Eclipse IDE)
 
 ## Description
-CityLink is a console program for a City Development Authority. The city is a **weighted graph**:
+CityLink-Planner is a console program for a City Development Authority. The city is a **weighted graph**:
 locations (sectors, hospitals, markets, the university ...) are nodes and two-way roads with their
 length in km are edges. The program helps the Authority to:
 
