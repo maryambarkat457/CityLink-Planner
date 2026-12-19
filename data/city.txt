@@ -1,0 +1,49 @@
+18 30
+Central_Hospital H
+Al_Shifa_Hospital H
+Care_Clinic H
+Sector_Alpha N
+Sector_Beta N
+Sector_Gamma N
+Sector_Delta N
+Main_Market N
+Old_Bazaar N
+City_University N
+Central_Library N
+Bus_Terminal N
+Railway_Station N
+City_Park N
+Stadium N
+Airport N
+Industrial_Zone N
+Tech_Park N
+Central_Hospital Sector_Alpha 2.1
+Central_Hospital Main_Market 1.8
+Central_Hospital City_Park 3.2
+Sector_Alpha Sector_Beta 2.8
+Sector_Alpha Old_Bazaar 1.6
+Sector_Beta Sector_Gamma 3.4
+Sector_Beta Central_Library 2.2
+Sector_Gamma Sector_Delta 2.5
+Sector_Gamma Stadium 4.1
+Sector_Delta Industrial_Zone 3.7
+Sector_Delta Tech_Park 5.0
+Main_Market Old_Bazaar 1.3
+Main_Market Bus_Terminal 2.4
+Main_Market City_University 3.5
+Old_Bazaar Railway_Station 2.9
+City_University Central_Library 1.9
+City_University Al_Shifa_Hospital 2.6
+City_University Tech_Park 4.4
+Al_Shifa_Hospital Care_Clinic 1.2
+Al_Shifa_Hospital Stadium 3.3
+Care_Clinic Industrial_Zone 2.7
+Bus_Terminal Railway_Station 1.7
+Bus_Terminal Airport 6.5
+Railway_Station City_Park 2.3
+City_Park Airport 5.4
+Stadium Tech_Park 2.0
+Industrial_Zone Airport 4.8
+Central_Library Stadium 3.9
+Sector_Alpha City_Park 4.2
+Care_Clinic Tech_Park 3.1
