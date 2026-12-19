@@ -8,7 +8,7 @@ import java.io.IOException;
  */
 public class Main {
 
-    static final String PROJECT_NAME = "CityLink";
+    static final String PROJECT_NAME = "CityLink-Planner";
 
     public static void main(String[] args) {
         CityGraph city = new CityGraph();
